@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "tachometer", "tachometer\tachometer.cproj", "{3562B04B-7A95-4BF3-B592-E10BBA25625D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AVR = Debug|AVR
+		Release|AVR = Release|AVR
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3562B04B-7A95-4BF3-B592-E10BBA25625D}.Debug|AVR.ActiveCfg = Debug|AVR
+		{3562B04B-7A95-4BF3-B592-E10BBA25625D}.Debug|AVR.Build.0 = Debug|AVR
+		{3562B04B-7A95-4BF3-B592-E10BBA25625D}.Release|AVR.ActiveCfg = Release|AVR
+		{3562B04B-7A95-4BF3-B592-E10BBA25625D}.Release|AVR.Build.0 = Release|AVR
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

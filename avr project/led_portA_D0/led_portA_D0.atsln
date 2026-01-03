@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "led_portA_D0", "led_portA_D0\led_portA_D0.cproj", "{8F51B6D5-3E63-44BB-81C9-2B8E389825FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AVR = Debug|AVR
+		Release|AVR = Release|AVR
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F51B6D5-3E63-44BB-81C9-2B8E389825FE}.Debug|AVR.ActiveCfg = Debug|AVR
+		{8F51B6D5-3E63-44BB-81C9-2B8E389825FE}.Debug|AVR.Build.0 = Debug|AVR
+		{8F51B6D5-3E63-44BB-81C9-2B8E389825FE}.Release|AVR.ActiveCfg = Release|AVR
+		{8F51B6D5-3E63-44BB-81C9-2B8E389825FE}.Release|AVR.Build.0 = Release|AVR
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

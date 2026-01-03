@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "ledbinl", "ledbinl\ledbinl.cproj", "{BBEE3B24-C636-4070-A715-E139B4DD3AA3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AVR = Debug|AVR
+		Release|AVR = Release|AVR
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBEE3B24-C636-4070-A715-E139B4DD3AA3}.Debug|AVR.ActiveCfg = Debug|AVR
+		{BBEE3B24-C636-4070-A715-E139B4DD3AA3}.Debug|AVR.Build.0 = Debug|AVR
+		{BBEE3B24-C636-4070-A715-E139B4DD3AA3}.Release|AVR.ActiveCfg = Release|AVR
+		{BBEE3B24-C636-4070-A715-E139B4DD3AA3}.Release|AVR.Build.0 = Release|AVR
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

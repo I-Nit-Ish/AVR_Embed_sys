@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "sensor", "sensor\sensor.cproj", "{BF118918-FE60-44C7-AA62-8F8090ED4458}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AVR = Debug|AVR
+		Release|AVR = Release|AVR
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF118918-FE60-44C7-AA62-8F8090ED4458}.Debug|AVR.ActiveCfg = Debug|AVR
+		{BF118918-FE60-44C7-AA62-8F8090ED4458}.Debug|AVR.Build.0 = Debug|AVR
+		{BF118918-FE60-44C7-AA62-8F8090ED4458}.Release|AVR.ActiveCfg = Release|AVR
+		{BF118918-FE60-44C7-AA62-8F8090ED4458}.Release|AVR.Build.0 = Release|AVR
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "lcd_display", "lcd_display\lcd_display.cproj", "{4E277175-3B62-4B1D-9ACC-57004CBBC2E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AVR = Debug|AVR
+		Release|AVR = Release|AVR
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E277175-3B62-4B1D-9ACC-57004CBBC2E5}.Debug|AVR.ActiveCfg = Debug|AVR
+		{4E277175-3B62-4B1D-9ACC-57004CBBC2E5}.Debug|AVR.Build.0 = Debug|AVR
+		{4E277175-3B62-4B1D-9ACC-57004CBBC2E5}.Release|AVR.ActiveCfg = Release|AVR
+		{4E277175-3B62-4B1D-9ACC-57004CBBC2E5}.Release|AVR.Build.0 = Release|AVR
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
